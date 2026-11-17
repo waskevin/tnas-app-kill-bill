@@ -1,0 +1,9 @@
+services:
+  kill-bill:
+    image: 
+killbill/killbill
+:
+0.24.22
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
