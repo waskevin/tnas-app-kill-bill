@@ -1,6 +1,6 @@
 # Kill Bill for TerraMaster TOS
 
-TOS 应用仓库说明：Kill Bill 的容器化部署与应用中心打包准备。
+Kill Bill  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
@@ -39,7 +39,6 @@ docker run -d --name kill-bill --restart unless-stopped -e TZ=Asia/Shanghai kill
 - 版本：固定版本标签，变更时更新说明。
 - 权限：默认不使用 privileged 和 host network。
 - 许可证：以 Kill Bill 上游项目许可证为准。
-- 本仓库仅包含 TerraMaster 应用说明与打包准备文件，不代表已提交 TerraMaster 审核。
 
 ## 相关链接
 
