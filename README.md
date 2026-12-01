@@ -6,7 +6,7 @@ Kill Bill  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
-Kill Bill 是一个可在自有 NAS 上运行的容器应用。
+Kill Bill 是开源订阅计费与支付平台，提供客户、产品目录、账单、支付和计费 API 服务；本 TOS 包用于在 NAS 上运行其服务端并通过健康接口确认启动状态。
 
 - 上游项目：https://killbill.io/
 - Docker 镜像：killbill/killbill:0.24.22
