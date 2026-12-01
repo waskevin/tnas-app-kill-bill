@@ -8,5 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Kill Bill container application prepared for TerraMaster TOS"
+  "description": "Kill Bill is an open-source subscription billing and payment platform that provides customer, catalog, invoice, payment, and billing API services on TerraMaster TOS."
 }
