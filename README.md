@@ -2,6 +2,8 @@
 
 Kill Bill  是面向 TerraMaster TOS 的应用说明与部署文档。
 
+本编排将服务端口 8080 映射为 NAS 端口 10083，并把 Kill Bill 数据目录持久化到命名卷 `killbill_data:/var/lib/killbill`。Kill Bill 的生产部署还需要按官方文档配置数据库与初始化参数；本包只在完成依赖配置后使用。
+
 ## 应用简介
 
 Kill Bill 是一个可在自有 NAS 上运行的容器应用。

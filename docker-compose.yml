@@ -2,5 +2,12 @@ services:
   kill-bill:
     image: killbill/killbill:0.24.22
     restart: unless-stopped
+    ports:
+      - "10083:8080"
+    volumes:
+      - killbill_data:/var/lib/killbill
     environment:
       TZ: Asia/Shanghai
+
+volumes:
+  killbill_data:
